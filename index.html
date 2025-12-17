@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* フッターのリンクをボタンのように見せるためのスタイル */
+    .contact-me a {
+        display: inline-block; /* ボタンのように振る舞うようにする */
+        margin: 0 10px;
+        padding: 8px 15px;
+        text-decoration: none; /* 下線を消す */
+        background-color: #007bff; /* ボタンの背景色 */
+        color: white; /* テキストの色 */
+        border-radius: 5px; /* 角を丸くする */
+        font-weight: bold;
+        transition: background-color 0.3s;
+    }
+
+    .contact-me a:hover {
+        background-color: #0056b3;
+    }
+    
+    /* フッター全体を少し上に移動させるための調整例 (前回の要望より) */
+    .contact-me {
+        margin-top: 40px; 
+        padding: 20px 0;
+        text-align: center;
+        width: 100%;
+        border-top: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="light-mode">
+    <div class="home-desktop-light">
+      
+      <div class="hero">
+        <div class="container">
+          <div class="column">
+            <div class="content">
+              <p class="text">Hi, I’m Damdinsuren <br />Munkhbilbileg 👋</p>
+              <button id="contactBtn">Contact Me</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about">
+        <div class="text-wrapper">
+          <h2>About This Project</h2>
+          <p>
+            私の作品は、<strong>服、スニーカー、アクセサリー</strong>を販売するオンラインショッピングサイトです。このサイトは、Figmaアプリを使用して自分で作成したもので、ユーザーが簡単かつ迅速に購入できるように設計されています。シンプルな構造と使いやすいデザインを備え、スマートフォンやその他のデバイスに完全に対応しています。また、販売アイテムのカテゴリーごとの割合は$\sigma$を用いて計算・表示することができます。
+          </p>
+        </div>
+      </div>
+
+      <img class="screenshot" src="image1.png" alt="Screenshot 1" />
+      <img class="img" src="image2.png" alt="Screenshot 2" />
+
+    </div>
+  </div>
+
+  <footer class="contact-me">
+    <p>Munkhbileg Damdinsuren | Email: s24c158b@nmct.edu.mn</p>
+    <a href="explanation.html" id="explanationButton">Explanation</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

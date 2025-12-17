@@ -1,0 +1,154 @@
+/* --- Global --- */
+.light-mode {
+  display: flex;
+  height: 2469px;
+  align-items: flex-start;
+  gap: 64px;
+  position: relative;
+  width: 100%;
+  min-width: 1440px;
+}
+
+.light-mode .home-desktop-light {
+  position: relative;
+  width: 1440px;
+  height: 2469px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+/* --- Hero Section --- */
+.light-mode .hero {
+  position: absolute;
+  top: 73px;
+  left: 112px;
+  width: 1440px;
+  height: 264px;
+  display: flex;
+  background-color: #f0f0f0; /* var(--primitives-gray-default) */
+  overflow: hidden;
+}
+
+.light-mode .container {
+  display: flex;
+  margin-top: -38px;
+  width: 1131px;
+  height: 432px;
+  position: relative;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 48px 48px;
+  padding: 0px 32px;
+}
+
+.light-mode .column {
+  display: inline-flex;
+  flex-direction: column;
+  max-width: 768px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 48px;
+  position: relative;
+  flex: 0 0 auto;
+  align-self: stretch;
+}
+
+.light-mode .content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.light-mode .text {
+  position: relative;
+  width: 1082px;
+  margin-top: -1px;
+  margin-right: -314px;
+  font-family: var(--heading-h1-bold-desktop-font-family);
+  font-weight: var(--heading-h1-bold-desktop-font-weight);
+  color: var(--primitives-gray-900);
+  font-size: 50px;
+  letter-spacing: var(--heading-h1-bold-desktop-letter-spacing);
+  line-height: var(--heading-h1-bold-desktop-line-height);
+  font-style: var(--heading-h1-bold-desktop-font-style);
+}
+
+/* --- About Section --- */
+.light-mode .about {
+  position: absolute;
+  top: 747px;
+  left: -3px;
+  width: 1440px;
+  height: 1299px;
+  display: flex;
+  background-color: #f9f9f9; /* var(--primitives-gray-50) */
+}
+
+.light-mode .text-wrapper {
+  margin-top: 213px;
+  width: 900px;
+  height: 437px;
+  margin-left: 477px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: -0.64px;
+  line-height: 72px;
+}
+
+/* --- Screenshots / Images --- */
+.light-mode .screenshot {
+  position: absolute;
+  top: 0;
+  left: 888px;
+  width: 364px;
+  height: 756px;
+  aspect-ratio: 0.48;
+}
+
+.light-mode .img {
+  position: absolute;
+  top: 948px;
+  left: 80px;
+  width: 339px;
+  height: 703px;
+  aspect-ratio: 0.48;
+}
+
+/* --- Contact Section --- */
+.light-mode .contact-me {
+  position: absolute;
+  top: 5997px;
+  left: 0;
+  width: 1440px;
+  height: 560px;
+  background-color: #f0f0f0; /* var(--primitives-gray-default) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* --- Button --- */
+#contactBtn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#contactBtn:hover {
+  background-color: #005bb5;
+}

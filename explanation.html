@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Explanation</title>
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" /> 
+  <style>
+    /* These styles are specific to the explanation page layout. */
+    body {
+      font-family: sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header, footer {
+      text-align: center;
+      padding: 10px 0;
+      border-top: 1px solid #ccc;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    .main-content {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .back-link {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+    }
+    /* Style for improvement images/screenshots */
+    .improvement-img {
+        display: block;
+        width: 100%; /* Make it fill the section width */
+        max-width: 500px;
+        height: auto;
+        margin: 10px auto 25px auto; /* Center with vertical spacing */
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="light-mode">
+    <div class="explanation-page">
+      
+      <header>
+        <h1>Project Explanation & Assessment</h1>
+      </header>
+
+      <div class="main-content">
+        
+        <section>
+          <h2>Assessment Conditions Status (5 Points Each)</h2>
+          <ul>
+            <li><strong>HTML Structure:</strong> Used more than 10 tags (`div`, `p`, `img`, `footer`, `a`, `header`, `section`, `ul`, `li`, `h1`, `h2`, etc.) and included 2 images.</li>
+            <li><strong>External Files:</strong> CSS (`style.css`) and JavaScript (`script.js`) are linked externally and shared across both pages.</li>
+            <li><strong>CSS Selectors:</strong> Over 10 selectors (class, ID, tag) are defined in `style.css`.</li>
+            <li><strong>JavaScript:</strong> Includes 1 event handler (`click` event for `#contactBtn`) in `script.js`.</li>
+            <li><strong>Comments:</strong> Code is fully commented in HTML, CSS, and JavaScript.</li>
+          </ul>
+        </section>
+
+        <section>
+            <h2>Personal Improvements (Self-made Enhancements: 1 Point Each)</h2>
+            
+            <p>1. <strong>Semantic HTML:</strong> Used `footer` and `header` tags for better accessibility and structure, replacing generic `div` tags.</p>
+            <img class="improvement-img" src="sematic_html.png"Screenshot showing the use of semantic tags: footer and header." />
+
+            <p>2. <strong>Responsive Button Styling:</strong> Applied modern CSS to the footer link, making it a clear, readable button with padding and a hover effect, instead of a simple text link.</p>
+            <img class="improvement-img" src="2.png"t alt="Screenshot showing the styled footer button with padding and color." />
+
+            <p>3. <strong>Custom Font Integration:</strong> Ensured the Figma-style fonts (via CSS) are correctly imported and applied across all content for visual consistency, enhancing the UX.</p>
+            <img class="improvement-img" src="3.png"Screenshot showing text using the intended custom font." />
+            
+        </section>
+
+        <section>
+          <h2>My Contact Information</h2>
+          <p>
+            <strong>Name:</strong> Munkhbilbileg Damdinsuren<br>
+            <strong>Email:</strong> s24c158b@nmct.edu.mn
+          </p>
+        </section>
+        
+        <a href="index.html" class="back-link">Back to Main Page</a>
+
+      </div>
+
+      <footer>
+        <p>&copy; Munkhbileg Damdinsuren</p>
+      </footer>
+
+    </div>
+  </div>
+</body>
+</html>
